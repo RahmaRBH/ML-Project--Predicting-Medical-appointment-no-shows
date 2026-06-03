@@ -1,2 +1,2 @@
 # ML-Project--Predicting-Medical-appointment-no-shows
-For my project, I will predict missed medical appointments (no-shows) using patient data such as age, gender, reminders, and scheduling details. I will compare models like logistic regression and decision trees, focusing on recall, and estimate the financial impact of no-shows on clinics.
+This model analyzes patient information such as age, gender, appointment reminders, and scheduling details to predict whether a patient will attend or miss a medical appointment. It helps identify potential no-shows and estimates their financial impact on clinics.
